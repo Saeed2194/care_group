@@ -1,0 +1,33 @@
+:root{--brand:#0d6efd;--brand-2:#198754}
+body{min-height:100vh;display:flex;flex-direction:column}
+.navbar-brand span{font-weight:700}
+.card{border-radius:12px}
+.card .badge{font-weight:500}
+footer{background:#0b0e11;color:#b9c0c8}
+footer a{color:#e5eefc;text-decoration:none}
+footer a:hover{text-decoration:underline}
+.section-title{display:flex;align-items:center;gap:.5rem}
+.section-title .dot{width:10px;height:10px;border-radius:50%;background:var(--brand)}
+/* Utilities */
+.text-muted-small{font-size:.875rem;color:#6c757d}
+
+/* Hero Landing */
+.hero-landing{min-height:68vh;display:block;overflow:hidden}
+.hero-landing .hero-bg{position:absolute;inset:0;background:#0b1a2a url('../img/hero.jpg') center/cover no-repeat;filter:saturate(105%) contrast(95%)}
+.hero-landing .hero-overlay{position:absolute;inset:0;background:
+  radial-gradient(1200px 600px at 10% 10%, rgba(13,110,253,.35), transparent 60%),
+  radial-gradient(800px 400px at 90% 20%, rgba(25,135,84,.35), transparent 60%),
+  linear-gradient(180deg, rgba(0,0,0,.45), rgba(0,0,0,.45));
+}
+.hero-landing .hero-title{letter-spacing:.2px}
+.hero-landing .hero-sub{max-width:56ch}
+.hero-landing .hero-eyebrow{font-weight:600;text-transform:uppercase;letter-spacing:.08em;opacity:.9}
+.hero-landing .hero-search .form-control{border-top-left-radius:999px;border-bottom-left-radius:999px}
+.hero-landing .hero-search .btn{border-top-right-radius:999px;border-bottom-right-radius:999px}
+
+/* Action cards overlapping the hero bottom */
+.hero-cards{margin-top:-40px;position:relative;z-index:2}
+.hero-card{border-radius:14px}
+.hero-card:hover{transform:translateY(-2px);transition:transform .2s ease}
+.hero-card-accent{background:linear-gradient(135deg, #00c2a8, #1ac8b9);color:#fff}
+.hero-card-accent .card-body{background:linear-gradient(135deg, rgba(255,255,255,.1), rgba(255,255,255,0));border-radius:14px}

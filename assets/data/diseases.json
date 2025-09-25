@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Influenza (Flu)",
+    "category": "Infectious",
+    "severity": "Moderate",
+    "summary": "A contagious respiratory illness caused by influenza viruses.",
+    "symptoms": ["Fever", "Cough", "Sore throat", "Body aches"],
+    "prevention": ["Annual vaccination", "Hand hygiene", "Avoid close contact when sick"],
+    "treatment": ["Rest", "Fluids", "Antiviral medications for high-risk groups"]
+  },
+  {
+    "id": 2,
+    "name": "Type 2 Diabetes",
+    "category": "Chronic",
+    "severity": "Moderate",
+    "summary": "A long-term metabolic disorder characterized by high blood sugar.",
+    "symptoms": ["Increased thirst", "Frequent urination", "Fatigue"],
+    "prevention": ["Healthy diet", "Regular exercise", "Weight management"],
+    "treatment": ["Lifestyle changes", "Metformin or other medications", "Insulin in some cases"]
+  },
+  {
+    "id": 3,
+    "name": "Hypertension",
+    "category": "Chronic",
+    "severity": "Mild",
+    "summary": "High blood pressure that can lead to serious health issues if unmanaged.",
+    "symptoms": ["Often asymptomatic", "Headaches", "Shortness of breath"],
+    "prevention": ["Reduce sodium", "Exercise", "Manage stress"],
+    "treatment": ["Antihypertensive drugs", "Lifestyle changes"]
+  },
+  {
+    "id": 4,
+    "name": "Asthma",
+    "category": "Chronic",
+    "severity": "Moderate",
+    "summary": "A condition in which airways narrow and swell producing extra mucus.",
+    "symptoms": ["Wheezing", "Shortness of breath", "Chest tightness"],
+    "prevention": ["Avoid triggers", "Follow asthma action plan"],
+    "treatment": ["Inhaled corticosteroids", "Bronchodilators"]
+  },
+  {
+    "id": 5,
+    "name": "COVID-19",
+    "category": "Infectious",
+    "severity": "Severe",
+    "summary": "Respiratory illness caused by SARS-CoV-2 with a range of symptoms.",
+    "symptoms": ["Fever", "Cough", "Loss of taste or smell", "Fatigue"],
+    "prevention": ["Vaccination", "Masking in high-risk settings", "Ventilation"],
+    "treatment": ["Supportive care", "Antivirals for eligible patients"]
+  },
+  {
+    "id": 6,
+    "name": "Sickle Cell Disease",
+    "category": "Genetic",
+    "severity": "Severe",
+    "summary": "Inherited red blood cell disorders affecting hemoglobin.",
+    "symptoms": ["Pain episodes", "Anemia", "Swelling of hands and feet"],
+    "prevention": ["Genetic counseling", "Prevent infections"],
+    "treatment": ["Pain management", "Hydroxyurea", "Blood transfusions"]
+  },
+  {
+    "id": 7,
+    "name": "Rheumatoid Arthritis",
+    "category": "Autoimmune",
+    "severity": "Moderate",
+    "summary": "An autoimmune disease causing joint inflammation.",
+    "symptoms": ["Joint pain", "Swelling", "Stiffness"],
+    "prevention": ["No specific prevention; early diagnosis helps"],
+    "treatment": ["NSAIDs", "DMARDs", "Biologics"]
+  }
+]

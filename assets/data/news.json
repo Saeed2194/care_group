@@ -1,0 +1,82 @@
+[
+    {
+        "id": 101,
+        "title": "New mRNA Vaccine Platform Shows Promise for Multiple Diseases",
+        "summary": "Researchers report a versatile mRNA platform enabling rapid vaccine development.",
+        "date": "2025-05-28",
+        "type": "Invention",
+        "url": "https:\/\/example.com\/mrna-platform"
+    },
+    {
+        "id": 102,
+        "title": "AI-Assisted Diagnostics Improve Early Cancer Detection",
+        "summary": "Clinical trials demonstrate improved sensitivity with AI-supported imaging.",
+        "date": "2025-07-10",
+        "type": "Research",
+        "url": "https:\/\/example.com\/ai-diagnostics"
+    },
+    {
+        "id": 103,
+        "title": "Wearable Glucose Monitors Gain Accuracy",
+        "summary": "Next-gen sensors enhance noninvasive glucose tracking for diabetics.",
+        "date": "2025-06-19",
+        "type": "Device",
+        "url": "https:\/\/example.com\/wearable-glucose"
+    },
+    {
+        "id": 104,
+        "title": "Global Influenza Outlook and Vaccine Update",
+        "summary": "WHO releases guidance for upcoming flu season formulations.",
+        "date": "2025-03-02",
+        "type": "Guidance",
+        "url": "https:\/\/example.com\/flu-outlook"
+    },
+    {
+        "id": 105,
+        "title": "CRISPR Therapy Receives Conditional Approval",
+        "summary": "Gene-editing therapy targets inherited blood disorders in phase III success.",
+        "date": "2025-08-15",
+        "type": "Regulatory",
+        "url": "https:\/\/example.com\/crispr-approval"
+    },
+    {
+        "id": 106,
+        "title": "Telemedicine Use Stabilizes Post-Pandemic",
+        "summary": "Hybrid care models show sustained patient satisfaction and outcomes.",
+        "date": "2025-01-20",
+        "type": "Policy",
+        "url": "https:\/\/example.com\/telemedicine-trends"
+    },
+    {
+        "id": 107,
+        "title": "3D-Printed Implants Reduce Surgery Time",
+        "summary": "Custom implants tailored from imaging data speed up orthopedic procedures.",
+        "date": "2025-02-11",
+        "type": "Invention",
+        "url": "https:\/\/example.com\/3d-implants"
+    },
+    {
+        "id": 108,
+        "title": "New Antiviral Shows Efficacy in Early Trials",
+        "summary": "Broad-spectrum candidate may help in future outbreaks.",
+        "date": "2025-04-05",
+        "type": "Research",
+        "url": "https:\/\/example.com\/new-antiviral"
+    },
+    {
+        "id": 109,
+        "title": "Smart Inhalers Provide Real-Time Feedback",
+        "summary": "Connected devices improve adherence in asthma management.",
+        "date": "2025-06-30",
+        "type": "Device",
+        "url": "https:\/\/example.com\/smart-inhalers"
+    },
+    {
+        "id": 110,
+        "title": "Covid-19",
+        "summary": "New Vaccine Invented",
+        "date": "2025-09-23",
+        "type": "Invention",
+        "url": "https:\/\/example.com\/mrna-platform"
+    }
+]
